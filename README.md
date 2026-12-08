@@ -1,5 +1,8 @@
 # inventory-forecast-optimizer
 
+[![CI](https://github.com/dgh19981102-max/inventory-forecast-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/dgh19981102-max/inventory-forecast-optimizer/actions/workflows/ci.yml)
+· [Showcase page](https://dgh19981102-max.github.io/inventory-forecast-optimizer/)
+
 **Excel in, optimal reorder plan out.** This tool forecasts weekly demand per product, with uncertainty. A mixed-integer program then decides how much to order each week, within warehouse space, cash budget, pack sizes, minimum order quantities and lead times. Both steps are checked by replaying real historical demand.
 
 Replaying 27 weeks of real demand for 30 products (Jun–Nov 2011, UCI Online Retail II), under the cost assumptions listed below:
